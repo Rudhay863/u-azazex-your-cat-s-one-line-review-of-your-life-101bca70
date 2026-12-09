@@ -10,9 +10,9 @@ this repository.
 import os
 
 LINE = (
-    "He works fourteen hours a day to afford a house I sleep in, "
-    "a car I ignore, and a bed I allow him to share "
-    "\u2014 two stars, the sunbeam was free."
+    "Ten years, one promotion, zero laps sat on. He chose the corner "
+    "office over the sunny spot on the rug \u2014 and I\u2019m the one "
+    "writing the review. Two stars."
 )
 
 

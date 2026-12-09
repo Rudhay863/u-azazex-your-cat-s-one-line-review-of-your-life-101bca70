@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/Rudhay863/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 [![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/Rudhay863/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
-A program that writes one line: the review a cat would write about its human's life choices. The human works fourteen-hour days to afford a house, a car, and a bed — all of which the cat already owns, on the cat's terms. The verdict: two stars, because the only thing in the house worth anything, the sunbeam, was free.
+A program that writes one line: the review a cat would write about its human's life choices. The cat audits a decade of its human's decisions like a performance review — ten years, one promotion, zero laps sat on — and notes the absurdity that the human chose the corner office over the sunny spot on the rug, yet the cat is the one writing the review. Two stars.
 
 ## Run it
 
