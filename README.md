@@ -6,6 +6,8 @@
 
 A program that writes one line: the review a cat would write about its human's life choices. The cat audits a decade of its human's decisions like a performance review — ten years, one promotion, zero laps sat on — and notes the absurdity that the human chose the corner office over the sunny spot on the rug, yet the cat is the one writing the review. Two stars.
 
+Referral: https://make.fun/r/xk7vph3j
+
 ## Run it
 
 ```sh
